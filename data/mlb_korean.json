@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "fetched_at": "2026-12-02T23:17+09:00",
+ "fetched_at": "2026-12-04T03:36+09:00",
  "source": "https://statsapi.mlb.com/api/v1",
  "seed": false,
  "players": [
@@ -935,7 +935,7 @@
    "name": "Chan-Min Park",
    "name_ko": null,
    "position": "P",
-   "age": 17,
+   "age": 18,
    "birth_city": "Gwangju",
    "profile": {
     "birth": "2008-12-03",
