@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "fetched_at": "2026-12-16T16:51+09:00",
+ "fetched_at": "2026-12-17T08:19+09:00",
  "source": "https://statsapi.mlb.com/api/v1",
  "seed": false,
  "players": [
@@ -1007,6 +1007,32 @@
    "level": "루키",
    "splits": [],
    "headshot": "https://img.mlbstatic.com/mlb-photos/image/upload/w_213,q_auto:best/v1/people/842831/headshot/67/current"
+  },
+  {
+   "id": 844802,
+   "name": "Siwoo Kwon",
+   "name_ko": null,
+   "position": "P",
+   "age": 18,
+   "birth_city": "Seoul",
+   "profile": {
+    "birth": "2008-03-26",
+    "height": 185,
+    "weight": 85,
+    "bats": "R",
+    "throws": "R",
+    "position_name": "Pitcher"
+   },
+   "team": "DSL Blue Jays Blue",
+   "team_id": 604,
+   "team_ko": null,
+   "parent_org_id": 141,
+   "parent_org": "Toronto Blue Jays",
+   "parent_org_ko": "토론토 블루제이스",
+   "level_id": 16,
+   "level": "루키",
+   "splits": [],
+   "headshot": "https://img.mlbstatic.com/mlb-photos/image/upload/w_213,q_auto:best/v1/people/844802/headshot/67/current"
   },
   {
    "id": 845214,
