@@ -1,15 +1,15 @@
 {
- "fetched_at": "2026-12-30T05:48+09:00",
+ "fetched_at": "2026-12-31T04:49+09:00",
  "source": "https://www.koreabaseball.com",
  "seed": false,
  "script": "box-1",
  "live": false,
  "today": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "games": []
  },
  "yesterday": {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "games": []
  }
 }
